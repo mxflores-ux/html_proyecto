@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Realizar Donación | Unidos por un Futuro - ODS 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles2.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación con enlace de regreso a la Landing Page -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span>Unidos</span>
+          <small>por un Futuro</small>
+        </div>
+      </a>
+
+      <a href="index1.html" class="btn-back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+        Volver a la Landing Page
+      </a>
+    </div>
+  </header>
+
+  <!-- Cabecera de Donación -->
+  <section class="donate-hero">
+    <div class="container">
+      <span class="ods-pill">ODS 1 · Fin de la Pobreza</span>
+      <h1>Tu aporte transforma realidades hoy</h1>
+      <p>Selecciona el tipo de ayuda que deseas brindar, completa los datos y genera tu comprobante solidario al instante.</p>
+    </div>
+  </section>
+
+  <!-- Contenedor Principal: Formulario + Resumen en Vivo -->
+  <main class="container donation-workspace">
+    
+    <!-- Columna Izquierda: Pasos del Formulario -->
+    <div class="form-panel">
+      <form id="donationForm">
+        
+        <!-- Paso 1: Elegir categoría -->
+        <div class="form-step">
+          <div class="step-header">
+            <span class="badge-step">1</span>
+            <h2>¿Qué deseas donar hoy?</h2>
+          </div>
+
+          <div class="type-selector">
+            <label class="type-option active" data-type="dinero">
+              <input type="radio" name="tipoDonacion" value="Aporte Económico" checked />
+              <div class="option-icon">💳</div>
+              <div class="option-text">
+                <strong>Dinero</strong>
+                <span>Transferencia o tarjeta</span>
+              </div>
+            </label>
+
+            <label class="type-option" data-type="ropa">
+              <input type="radio" name="tipoDonacion" value="Donación de Ropa" />
+              <div class="option-icon">👕</div>
+              <div class="option-text">
+                <strong>Ropa</strong>
+                <span>Prendas en buen estado</span>
+              </div>
+            </label>
+
+            <label class="type-option" data-type="viveres">
+              <input type="radio" name="tipoDonacion" value="Canasta de Víveres" />
+              <div class="option-icon">🥫</div>
+              <div class="option-text">
+                <strong>Víveres</strong>
+                <span>Alimentos no perecibles</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Paso 2A: Opciones para Dinero -->
+        <div class="form-step dynamic-panel" id="panel-dinero">
+          <div class="step-header">
+            <span class="badge-step">2</span>
+            <h2>Elige el monto y frecuencia</h2>
+          </div>
+
+          <div class="frequency-toggle">
+            <button type="button" class="freq-btn active" data-freq="Aporte Único">Aporte Único</button>
+            <button type="button" class="freq-btn" data-freq="Donación Mensual">Donación Mensual ♥</button>
+          </div>
+
+          <div class="amounts-grid">
+            <button type="button" class="amount-btn" data-amount="5">$5</button>
+            <button type="button" class="amount-btn active" data-amount="15">$15</button>
+            <button type="button" class="amount-btn" data-amount="30">$30</button>
+            <button type="button" class="amount-btn" data-amount="50">$50</button>
+          </div>
+
+          <div class="custom-amount-box">
+            <label for="customAmount">Otro monto (USD):</label>
+            <div class="input-prefix">
+              <span>$</span>
+              <input type="number" id="customAmount" min="1" placeholder="Ej. 25" />
+            </div>
+          </div>
+
+          <div class="payment-methods">
+            <p class="sub-label">Método de pago:</p>
+            <div class="method-pills">
+              <label class="method-pill active">
+                <input type="radio" name="metodoPago" value="Tarjeta de Crédito / Débito" checked />
+                💳 Tarjeta
+              </label>
+              <label class="method-pill">
+                <input type="radio" name="metodoPago" value="Transferencia Bancaria" />
+                🏦 Transferencia
+              </label>
+              <label class="method-pill">
+                <input type="radio" name="metodoPago" value="Billetera Digital / QR" />
+                📱 Pago QR
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 2B: Opciones para Ropa o Víveres -->
+        <div class="form-step dynamic-panel hidden" id="panel-especie">
+          <div class="step-header">
+            <span class="badge-step">2</span>
+            <h2 id="especieTitle">Detalles de tu donación de ropa</h2>
+          </div>
+
+          <div class="input-group">
+            <label for="detalleItems">Describe brevemente lo que deseas entregar:</label>
+            <textarea id="detalleItems" rows="3" placeholder="Ej. 2 cajas con ropa de abrigo para niños y adultos, en excelente estado..."></textarea>
+          </div>
+
+          <div class="two-cols">
+            <div class="input-group">
+              <label for="modalidadEntrega">Modalidad de entrega:</label>
+              <select id="modalidadEntrega">
+                <option value="Recolección a domicilio">🚚 Recolección a domicilio</option>
+                <option value="Entrega en punto de acopio">📍 Punto de acopio cercano</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="fechaEntrega">Fecha preferida:</label>
+              <input type="date" id="fechaEntrega" />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="direccionEntrega">Dirección o sector:</label>
+            <input type="text" id="direccionEntrega" placeholder="Ej. Av. Solano y Remigio Crespo, Cuenca" />
+          </div>
+        </div>
+
+        <!-- Paso 3: Datos del Donante -->
+        <div class="form-step">
+          <div class="step-header">
+            <span class="badge-step">3</span>
+            <h2>Tus datos de contacto</h2>
+          </div>
+
+          <div class="two-cols">
+            <div class="input-group">
+              <label for="nombreDonante">Nombre completo *</label>
+              <input type="text" id="nombreDonante" required placeholder="Tu nombre y apellido" />
+            </div>
+
+            <div class="input-group">
+              <label for="correoDonante">Correo electrónico *</label>
+              <input type="email" id="correoDonante" required placeholder="correo@ejemplo.com" />
+            </div>
+          </div>
+
+          <div class="two-cols">
+            <div class="input-group">
+              <label for="telefonoDonante">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefonoDonante" placeholder="099 123 4567" />
+            </div>
+
+            <div class="input-group">
+              <label for="mensajeSolidario">Mensaje de apoyo (opcional)</label>
+              <input type="text" id="mensajeSolidario" placeholder="¡Con mucho cariño para las familias!" />
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit-donation shine-effect">
+          <span>Confirmar Donación</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+
+      </form>
+    </div>
+
+    <!-- Columna Derecha: Resumen Interactivo en Tiempo Real -->
+    <aside class="summary-panel">
+      <div class="summary-card">
+        <div class="summary-top">
+          <span class="live-dot"></span>
+          <h3>Resumen de tu Aporte</h3>
+        </div>
+
+        <div class="summary-details">
+          <div class="summary-row">
+            <span>Categoría:</span>
+            <strong id="sumTipo">Aporte Económico</strong>
+          </div>
+          <div class="summary-row" id="rowFrecuencia">
+            <span>Modalidad:</span>
+            <strong id="sumFrecuencia">Aporte Único</strong>
+          </div>
+          <div class="summary-row" id="rowMonto">
+            <span>Monto total:</span>
+            <strong class="highlight-price" id="sumMonto">$15.00 USD</strong>
+          </div>
+          <div class="summary-row hidden" id="rowEntrega">
+            <span>Entrega:</span>
+            <strong id="sumEntrega">Recolección a domicilio</strong>
+          </div>
+        </div>
+
+        <div class="impact-equivalence">
+          <div class="eq-icon">✨</div>
+          <p id="impactText">Con <strong>$15 USD</strong> financias una canasta básica de alimentos para una familia durante una semana.</p>
+        </div>
+
+        <div class="trust-box">
+          <p>🔒 <strong>100% Transparencia ODS 1:</strong> Tu aporte llega sin intermediarios a comunidades vulnerables.</p>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Modal de Confirmación Exitosa -->
+  <div class="modal-backdrop hidden" id="successModal">
+    <div class="modal-card">
+      <div class="success-check">✓</div>
+      <h2>¡Gracias por tu generosidad, <span id="modalName">Donante</span>!</h2>
+      <p>Hemos registrado tu <strong id="modalType">Aporte Económico</strong> correctamente. Hemos enviado el comprobante y seguimiento a tu correo.</p>
+      
+      <div class="ticket-box">
+        <div><span>Código de seguimiento:</span><strong id="ticketCode">#ODS1-8492</strong></div>
+        <div><span>Detalle:</span><strong id="ticketDetail">$15.00 USD</strong></div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="index.html" class="btn-modal-primary">Volver al Inicio</a>
+        <button type="button" class="btn-modal-secondary" id="closeModalBtn">Hacer otra donación</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <span><strong>Unidos por un Futuro</strong> | ODS 1: Fin de la pobreza</span>
+      <span>Plataforma Oficial de Donaciones ♥</span>
+    </div>
+  </footer>
+
+  <!-- Lógica Interactiva -->
+  <script>
+    const typeOptions = document.querySelectorAll('.type-option');
+    const panelDinero = document.getElementById('panel-dinero');
+    const panelEspecie = document.getElementById('panel-especie');
+    const especieTitle = document.getElementById('especieTitle');
+
+    const freqBtns = document.querySelectorAll('.freq-btn');
+    const amountBtns = document.querySelectorAll('.amount-btn');
+    const customAmount = document.getElementById('customAmount');
+    const methodPills = document.querySelectorAll('.method-pill');
+    const modalidadEntrega = document.getElementById('modalidadEntrega');
+
+    // Elementos del Resumen en Vivo
+    const sumTipo = document.getElementById('sumTipo');
+    const sumFrecuencia = document.getElementById('sumFrecuencia');
+    const sumMonto = document.getElementById('sumMonto');
+    const sumEntrega = document.getElementById('sumEntrega');
+    const rowFrecuencia = document.getElementById('rowFrecuencia');
+    const rowMonto = document.getElementById('rowMonto');
+    const rowEntrega = document.getElementById('rowEntrega');
+    const impactText = document.getElementById('impactText');
+
+    let selectedType = 'dinero';
+    let selectedAmount = 15;
+    let selectedFreq = 'Aporte Único';
+
+    // Actualizar mensaje de impacto según selección
+    function updateImpactMessage() {
+      if (selectedType === 'dinero') {
+        if (selectedAmount < 10) {
+          impactText.innerHTML = `Con <strong>$${selectedAmount} USD</strong> cubres desayunos nutritivos para niños en edad escolar.`;
+        } else if (selectedAmount < 30) {
+          impactText.innerHTML = `Con <strong>$${selectedAmount} USD</strong> financias una canasta básica de alimentos para una familia durante una semana.`;
+        } else {
+          impactText.innerHTML = `Con <strong>$${selectedAmount} USD</strong> apoyas con alimentación completa y kit escolar a una familia vulnerable.`;
+        }
+      } else if (selectedType === 'ropa') {
+        impactText.innerHTML = `Tu <strong>donación de ropa</strong> brinda abrigo y dignidad a niños y adultos en temporada fría.`;
+      } else {
+        impactText.innerHTML = `Tus <strong>víveres</strong> garantizan seguridad alimentaria directa para hogares que más lo necesitan.`;
+      }
+    }
+
+    // Cambio de tipo de donación (Dinero / Ropa / Víveres)
+    typeOptions.forEach(opt => {
+      opt.addEventListener('click', () => {
+        typeOptions.forEach(o => o.classList.remove('active'));
+        opt.classList.add('active');
+        selectedType = opt.getAttribute('data-type');
+        const labelText = opt.querySelector('input').value;
+        sumTipo.textContent = labelText;
+
+        if (selectedType === 'dinero') {
+          panelDinero.classList.remove('hidden');
+          panelEspecie.classList.add('hidden');
+          rowFrecuencia.classList.remove('hidden');
+          rowMonto.classList.remove('hidden');
+          rowEntrega.classList.add('hidden');
+        } else {
+          panelDinero.classList.add('hidden');
+          panelEspecie.classList.remove('hidden');
+          rowFrecuencia.classList.add('hidden');
+          rowMonto.classList.add('hidden');
+          rowEntrega.classList.remove('hidden');
+          especieTitle.textContent = selectedType === 'ropa'
+            ? 'Detalles de tu donación de ropa'
+            : 'Detalles de tu donación de víveres';
+        }
+        updateImpactMessage();
+      });
+    });
+
+    // Frecuencia (Único / Mensual)
+    freqBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        freqBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedFreq = btn.getAttribute('data-freq');
+        sumFrecuencia.textContent = selectedFreq;
+      });
+    });
+
+    // Montos predefinidos
+    amountBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        amountBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        customAmount.value = '';
+        selectedAmount = Number(btn.getAttribute('data-amount'));
+        sumMonto.textContent = `$${selectedAmount.toFixed(2)} USD`;
+        updateImpactMessage();
+      });
+    });
+
+    // Monto personalizado
+    customAmount.addEventListener('input', () => {
+      const val = Number(customAmount.value);
+      if (val > 0) {
+        amountBtns.forEach(b => b.classList.remove('active'));
+        selectedAmount = val;
+        sumMonto.textContent = `$${selectedAmount.toFixed(2)} USD`;
+        updateImpactMessage();
+      }
+    });
+
+    // Métodos de pago
+    methodPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        methodPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+      });
+    });
+
+    // Modalidad de entrega en especie
+    modalidadEntrega.addEventListener('change', () => {
+      sumEntrega.textContent = modalidadEntrega.value;
+    });
+
+    // Envío del formulario y apertura del comprobante
+    const donationForm = document.getElementById('donationForm');
+    const successModal = document.getElementById('successModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    donationForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById('nombreDonante').value.trim();
+      document.getElementById('modalName').textContent = nombre || 'Amigo Solidario';
+      document.getElementById('modalType').textContent = sumTipo.textContent;
+      document.getElementById('ticketCode').textContent = '#ODS1-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('ticketDetail').textContent = selectedType === 'dinero'
+        ? `$${selectedAmount.toFixed(2)} USD (${selectedFreq})`
+        : modalidadEntrega.value;
+
+      successModal.classList.remove('hidden');
+    });
+
+    closeModalBtn.addEventListener('click', () => {
+      successModal.classList.add('hidden');
+      donationForm.reset();
+    });
+  </script>
+</body>
+</html>

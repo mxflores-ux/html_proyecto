@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unidos por un Futuro | ODS 1 - Fin de la Pobreza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navegación -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span>Unidos</span>
+          <small>por un Futuro</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#que-donar">Nuestra App</a>
+        <a href="#como-funciona">Cómo Funciona</a>
+        <a href="#impacto">Impacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#donar-ahora" class="btn btn-primary btn-sm shine-effect">
+          Ir a Donar
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="sdg-badge-box">
+          <div class="sdg-card">
+            <div class="sdg-header">
+              <span class="sdg-num">1</span>
+              <span class="sdg-title">FIN DE<br>LA POBREZA</span>
+            </div>
+            <div class="sdg-icons">
+              <!-- Siluetas estilo ODS 1 -->
+              <svg viewBox="0 0 120 40" fill="currentColor">
+                <circle cx="15" cy="8" r="4"/><path d="M9 14h12v12h-3v12h-6V26H9V14z"/>
+                <circle cx="38" cy="10" r="3.5"/><path d="M32 16h12l2 10h-4v12h-8V26h-4l2-10z"/>
+                <circle cx="60" cy="14" r="3"/><path d="M55 19h10v9h-2v10h-6V28h-2v-9z"/>
+                <circle cx="82" cy="10" r="3.5"/><path d="M76 16h12v11h-3v11h-6V27h-3V16z"/>
+                <circle cx="105" cy="8" r="4"/><path d="M99 14h12v12h-3v12h-6V26h-3V14z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="hero-headline">
+            <h1>Juntos podemos poner fin a la <span class="highlight-word">pobreza</span></h1>
+          </div>
+        </div>
+
+        <p class="hero-description">
+          Con tu ayuda, construimos un mundo con más oportunidades para todos. Cada prenda, alimento o aporte económico llega directamente a familias en situación vulnerable.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#donar-ahora" class="btn btn-primary btn-lg shine-effect">
+            Dona y Transforma
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </a>
+          <a href="#como-funciona" class="btn btn-glass btn-lg">
+            Ver cómo funciona
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ola divisoria inferior -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,45 C360,95 1080,-5 1440,55 L1440,90 L0,90 Z" fill="#ffffff"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Sección: ¿Qué puedes donar? -->
+  <section class="section donate-options" id="que-donar">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="pill-tag">3 Formas de Ayudar</span>
+        <h2>¿Qué puedes donar?</h2>
+        <p>Cada aporte cuenta. Dona lo que puedas y ayuda a quienes más lo necesitan.</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Tarjeta 1: Ropa -->
+        <article class="donate-card card-ropa reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="38" height="38">
+              <path d="M16 4l4 3-2 4-2-1v10H8V10l-2 1-2-4 4-3c1 1.5 2.5 2 4 2s3-.5 4-2z"/>
+            </svg>
+          </div>
+          <div class="card-info">
+            <h3>Ropa</h3>
+            <p>Prendas en buen estado para todas las edades y temporadas.</p>
+            <span class="card-tag">Recolección a domicilio</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Víveres -->
+        <article class="donate-card card-viveres reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="38" height="38">
+              <path d="M7 9V7a5 5 0 0 1 10 0v2h3v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9h3zm2 0h6V7a3 3 0 0 0-6 0v2zm3 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/>
+            </svg>
+          </div>
+          <div class="card-info">
+            <h3>Víveres</h3>
+            <p>Alimentos no perecibles y canastas básicas para familias.</p>
+            <span class="card-tag">Entrega directa</span>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Dinero -->
+        <article class="donate-card card-dinero reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="38" height="38">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-1c-1.5 0-2.8-.8-3.2-2.1l1.8-.7c.3.7 1 1.1 1.9 1.1 1 0 1.7-.5 1.7-1.2 0-.8-.7-1.1-2.1-1.5-1.9-.5-3.1-1.2-3.1-2.9 0-1.5 1.1-2.6 2.8-2.9V5h2v1c1.3.1 2.3.8 2.8 1.9l-1.7.8c-.3-.6-.9-.9-1.6-.9-.9 0-1.5.4-1.5 1.1 0 .7.6 1 2 1.4 2 .5 3.2 1.3 3.2 3 0 1.6-1.2 2.7-3 2.9V17z"/>
+            </svg>
+          </div>
+          <div class="card-info">
+            <h3>Dinero</h3>
+            <p>Aportes económicos 100% transparentes y trazables.</p>
+            <span class="card-tag">Desde $1 USD</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: ¿Cómo funciona nuestra app? -->
+  <section class="section how-it-works" id="como-funciona">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="pill-tag">Proceso Simple</span>
+        <h2>¿Cómo funciona nuestra app?</h2>
+        <p>Es fácil, rápido y seguro transformar vidas en 4 pasos.</p>
+      </div>
+
+      <div class="workflow-layout">
+        <!-- Pasos conectados -->
+        <div class="steps-container">
+          <div class="step-item reveal">
+            <div class="step-icon-wrap">
+              <span class="step-number">1</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="26" height="26">
+                <rect x="5" y="2" width="14" height="20" rx="3"/>
+                <circle cx="12" cy="10" r="3"/>
+                <path d="M8 17c1-2 7-2 8 0"/>
+              </svg>
+            </div>
+            <h4>Regístrate</h4>
+            <p>Crea tu cuenta gratuita en menos de un minuto.</p>
+          </div>
+
+          <div class="step-arrow reveal">→</div>
+
+          <div class="step-item reveal">
+            <div class="step-icon-wrap">
+              <span class="step-number">2</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="26" height="26">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h4>Elige tu donación</h4>
+            <p>Selecciona ropa, víveres o aporte monetario.</p>
+          </div>
+
+          <div class="step-arrow reveal">→</div>
+
+          <div class="step-item reveal">
+            <div class="step-icon-wrap">
+              <span class="step-number">3</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="26" height="26">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <h4>Confirma tu aporte</h4>
+            <p>Agenda el punto de entrega o recolección.</p>
+          </div>
+
+          <div class="step-arrow reveal">→</div>
+
+          <div class="step-item reveal">
+            <div class="step-icon-wrap">
+              <span class="step-number">4</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="26" height="26">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h4>Cambia vidas</h4>
+            <p>Recibe notificación cuando tu ayuda llegue a destino.</p>
+          </div>
+        </div>
+
+        <!-- Mockup flotante del celular -->
+        <div class="phone-showcase reveal">
+          <div class="phone-frame floating-phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-top">
+                <div class="app-heart">♥</div>
+                <strong>Unidos</strong>
+                <span>por un Futuro</span>
+              </div>
+              <p class="app-prompt">¿Qué quieres donar hoy?</p>
+              <button type="button" class="app-btn active" data-msg="Donación de Ropa seleccionada">
+                👕 Donar Ropa
+              </button>
+              <button type="button" class="app-btn" data-msg="Canasta de Víveres seleccionada">
+                🥫 Donar Víveres
+              </button>
+              <button type="button" class="app-btn" data-msg="Aporte Económico seleccionado">
+                💳 Donar Dinero
+              </button>
+              <div class="app-status" id="phoneStatus">Toca una opción para simular</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Roja de Impacto -->
+  <section class="impact-section" id="impacto">
+    <div class="wave-top">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,20 C480,80 960,-20 1440,40 L1440,70 L0,70 Z" fill="#E5243B"></path>
+      </svg>
+    </div>
+
+    <div class="container impact-grid">
+      <div class="impact-content reveal">
+        <h2>Pequeñas donaciones, grandes cambios</h2>
+        <p>
+          Contribuye a reducir la pobreza y a brindar apoyo a familias en situación vulnerable, impulsando una sociedad más justa y solidaria alineada con el ODS 1.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-number" data-target="1250">0</span><span>+</span>
+            <small>Familias apoyadas</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" data-target="4800">0</span><span>+</span>
+            <small>Donaciones entregadas</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" data-target="100">0</span><span>%</span>
+            <small>Trazabilidad solidaria</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="impact-visual reveal">
+        <div class="impact-photo-card">
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="Manos solidarias entregando ayuda" />
+          <div class="floating-badge">
+            <span>♥</span> Ayuda real en tiempo real
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Final CTA hacia tu Página Web de Donaciones -->
+  <section class="final-cta" id="donar-ahora">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div class="cta-text">
+          <span class="cta-eyebrow">Únete al movimiento ODS 1</span>
+          <h2>¿Listo para hacer tu aporte hoy?</h2>
+          <p>Accede directamente a nuestra plataforma oficial de donaciones y elige cómo quieres ayudar.</p>
+        </div>
+
+        <div class="cta-action-area">
+          <!-- CAMBIA EL HREF POR EL ENLACE DE TU PÁGINA WEB DE DONACIONES -->
+          <a href="index2.html" class="btn-donate-final pulse-ring" id="finalDonationBtn">
+            <span class="btn-heart">♥</span>
+            <span>Ir a la Página de Donaciones</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>Unidos por un Futuro</strong>
+        <span>|</span>
+        <span>ODS 1: Fin de la pobreza</span>
+      </div>
+      <p>Sigamos construyendo un mundo con más oportunidades ♥</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript para las animaciones e interactividad -->
+  <script>
+    // 1. Barra de progreso superior y efecto en el navbar
+    const scrollProgress = document.getElementById('scrollProgress');
+    const navbar = document.getElementById('navbar');
+    const heroBg = document.getElementById('heroBg');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      scrollProgress.style.width = progress + '%';
+
+      if (scrollTop > 40) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+
+      // Efecto parallax suave en el fondo del Hero
+      if (heroBg && scrollTop < 700) {
+        heroBg.style.transform = `scale(1.08) translateY(${scrollTop * 0.25}px)`;
+      }
+    });
+
+    // 2. Menú responsive en móviles
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      menuToggle.classList.toggle('active');
+    });
+
+    // 3. Animación Reveal al hacer scroll (Intersection Observer)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, index * 80);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // 4. Efecto 3D Tilt en tarjetas de donación
+    document.querySelectorAll('[data-tilt]').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -8;
+        const rotateY = ((x - centerX) / centerX) * 8;
+        card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+      });
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(900px) rotateX(0) rotateY(0) translateY(0)';
+      });
+    });
+
+    // 5. Interactividad del teléfono mockup
+    const appButtons = document.querySelectorAll('.app-btn');
+    const phoneStatus = document.getElementById('phoneStatus');
+    appButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        appButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        phoneStatus.textContent = btn.getAttribute('data-msg');
+      });
+    });
+
+    // 6. Contadores animados en la sección de Impacto
+    const counters = document.querySelectorAll('.stat-number');
+    let counted = false;
+    const statsObserver = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting && !counted) {
+        counted = true;
+        counters.forEach(counter => {
+          const target = +counter.getAttribute('data-target');
+          const duration = 1600;
+          const step = target / (duration / 16);
+          let current = 0;
+
+          const updateCounter = () => {
+            current += step;
+            if (current < target) {
+              counter.textContent = Math.floor(current).toLocaleString();
+              requestAnimationFrame(updateCounter);
+            } else {
+              counter.textContent = target.toLocaleString();
+            }
+          };
+          updateCounter();
+        });
+      }
+    }, { threshold: 0.4 });
+
+    const impactSection = document.getElementById('impacto');
+    if (impactSection) statsObserver.observe(impactSection);
+  </script>
+</body>
+</html>

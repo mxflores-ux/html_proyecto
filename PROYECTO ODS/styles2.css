@@ -1,0 +1,694 @@
+/* =========================================
+   VARIABLES Y ESTILOS BASE (ODS 1 PALETTE)
+   ========================================= */
+:root {
+  --ods-red: #E5243B;
+  --ods-red-dark: #B8172B;
+  --ods-red-light: #FFF1F3;
+  --dark: #1A1D24;
+  --text-muted: #5A6275;
+  --bg-page: #F6F7FB;
+  --white: #FFFFFF;
+  --border: #E4E7EE;
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --shadow-card: 0 14px 35px rgba(26, 29, 36, 0.06);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1140px, 92%);
+  margin: 0 auto;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* =========================================
+   BARRA DE NAVEGACIÓN
+   ========================================= */
+.navbar {
+  background: var(--white);
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--ods-red);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-text span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.brand-text small {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--ods-red);
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 50px;
+  background: var(--ods-red-light);
+  color: var(--ods-red);
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: all 0.25s ease;
+}
+
+.btn-back:hover {
+  background: var(--ods-red);
+  color: var(--white);
+  transform: translateX(-3px);
+}
+
+/* =========================================
+   CABECERA DE DONACIÓN
+   ========================================= */
+.donate-hero {
+  background: linear-gradient(125deg, var(--ods-red) 0%, #B8172B 100%);
+  color: var(--white);
+  padding: 52px 0 85px;
+  text-align: center;
+}
+
+.ods-pill {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.donate-hero h1 {
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.donate-hero p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.02rem;
+}
+
+/* =========================================
+   WORKSPACE: FORMULARIO Y RESUMEN
+   ========================================= */
+.donation-workspace {
+  display: grid;
+  grid-template-columns: 1.45fr 0.85fr;
+  gap: 28px;
+  margin-top: -48px;
+  margin-bottom: 70px;
+  align-items: start;
+}
+
+.form-panel {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 34px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border);
+}
+
+.form-step {
+  margin-bottom: 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  animation: fadeSlide 0.35s ease;
+}
+
+.form-step:last-of-type {
+  border-bottom: none;
+  margin-bottom: 20px;
+  padding-bottom: 0;
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.badge-step {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--ods-red);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 0.9rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.step-header h2 {
+  font-size: 1.22rem;
+  font-weight: 800;
+}
+
+/* Selector de Categoría (Dinero / Ropa / Víveres) */
+.type-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.type-option {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  background: #FAFBFD;
+}
+
+.type-option input {
+  display: none;
+}
+
+.option-icon {
+  font-size: 1.8rem;
+}
+
+.option-text strong {
+  display: block;
+  font-size: 0.98rem;
+}
+
+.option-text span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.type-option:hover {
+  border-color: #F4A2AC;
+  transform: translateY(-2px);
+}
+
+.type-option.active {
+  border-color: var(--ods-red);
+  background: var(--ods-red-light);
+  box-shadow: 0 8px 20px rgba(229, 36, 59, 0.12);
+}
+
+/* Frecuencia y Montos */
+.frequency-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #F1F3F8;
+  padding: 5px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.freq-btn {
+  border: none;
+  background: transparent;
+  padding: 10px;
+  border-radius: 9px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.freq-btn.active {
+  background: var(--white);
+  color: var(--ods-red);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.amounts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.amount-btn {
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--dark);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.amount-btn:hover {
+  border-color: var(--ods-red);
+}
+
+.amount-btn.active {
+  background: var(--ods-red);
+  border-color: var(--ods-red);
+  color: var(--white);
+  transform: scale(1.03);
+}
+
+.custom-amount-box {
+  margin-bottom: 20px;
+}
+
+.custom-amount-box label,
+.sub-label,
+.input-group label {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--dark);
+}
+
+.input-prefix {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.input-prefix span {
+  padding: 11px 14px;
+  background: #F4F5F8;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.input-prefix input {
+  border: none;
+  padding: 11px 14px;
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+/* Métodos de pago */
+.method-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.method-pill {
+  padding: 10px 16px;
+  border-radius: 50px;
+  border: 1.5px solid var(--border);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.method-pill input {
+  display: none;
+}
+
+.method-pill.active {
+  border-color: var(--ods-red);
+  background: var(--ods-red-light);
+  color: var(--ods-red);
+}
+
+/* Inputs Generales */
+.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.input-group {
+  margin-bottom: 14px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  font-family: inherit;
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.25s;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+  border-color: var(--ods-red);
+}
+
+/* Botón Confirmar */
+.btn-submit-donation {
+  width: 100%;
+  padding: 17px 28px;
+  border: none;
+  border-radius: 50px;
+  background: var(--ods-red);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(229, 36, 59, 0.35);
+  transition: transform 0.25s ease, background 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-submit-donation:hover {
+  background: var(--ods-red-dark);
+  transform: translateY(-3px);
+}
+
+.shine-effect::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transform: skewX(-25deg);
+  animation: shine 4s infinite;
+}
+
+/* =========================================
+   PANEL LATERAL DE RESUMEN EN VIVO
+   ========================================= */
+.summary-panel {
+  position: sticky;
+  top: 90px;
+}
+
+.summary-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border);
+}
+
+.summary-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.live-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+}
+
+.summary-top h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.summary-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+}
+
+.summary-row span {
+  color: var(--text-muted);
+}
+
+.highlight-price {
+  color: var(--ods-red);
+  font-size: 1.15rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.impact-equivalence {
+  background: var(--ods-red-light);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.eq-icon {
+  font-size: 1.3rem;
+}
+
+.impact-equivalence p {
+  font-size: 0.86rem;
+  color: var(--dark);
+}
+
+.trust-box {
+  background: #F4F6FA;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* =========================================
+   MODAL DE CONFIRMACIÓN
+   ========================================= */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 20, 26, 0.72);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 999;
+}
+
+.modal-card {
+  background: var(--white);
+  max-width: 460px;
+  width: 100%;
+  border-radius: 26px;
+  padding: 36px 28px;
+  text-align: center;
+  animation: popIn 0.35s ease;
+}
+
+.success-check {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #10B981;
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  box-shadow: 0 12px 25px rgba(16, 185, 129, 0.35);
+}
+
+.modal-card h2 {
+  font-size: 1.45rem;
+  margin-bottom: 10px;
+}
+
+.modal-card p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.ticket-box {
+  background: #F7F8FC;
+  border: 1.5px dashed #CBD2E1;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.ticket-box div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-modal-primary {
+  padding: 13px;
+  border-radius: 50px;
+  background: var(--ods-red);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.btn-modal-secondary {
+  padding: 12px;
+  border-radius: 50px;
+  border: 1.5px solid var(--border);
+  background: var(--white);
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================================
+   FOOTER Y ANIMACIONES
+   ========================================= */
+.footer {
+  background: var(--ods-red);
+  color: var(--white);
+  padding: 20px 0;
+  font-size: 0.88rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  25% { left: 140%; }
+  100% { left: 140%; }
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .donation-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .type-selector,
+  .two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .amounts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-panel {
+    padding: 22px 18px;
+  }
+}
